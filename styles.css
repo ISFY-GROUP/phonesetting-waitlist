@@ -206,7 +206,7 @@ section[id], aside[id] { scroll-margin-top: calc(var(--head) + 24px); }
 .access__done { display: grid; gap: 14px; outline: none; }
 .access__check { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--lime); color: var(--lime-ink); }
 .access__done-copy { font-size: 16px; color: var(--ink-2); }
-.access__done-copy strong { color: var(--ink); font-weight: 500; word-break: break-all; }
+.access__done-copy strong { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
 
 /* Exhibit */
 .exhibit {
